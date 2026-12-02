@@ -1,6 +1,18 @@
 import math
 from rapidfuzz.distance import Levenshtein
 
+"""
+1. Принимаю словарь: поле: ответ студента
+2. Создаю свой словарь с правильностью ответов
+3. Вывожу одним result в main функции
+"""
+
+
+def main(answers):
+    res1 = check_definition(answers["filed1"])
+    res2 = check_definition(answers["filed2"])
+    return [res1, res2]
+
 pi = math.pi
 error = 0.05
 

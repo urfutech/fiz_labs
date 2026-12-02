@@ -1,4 +1,3 @@
-#python -m unittest tests_lab_1 -v - проверка всех тестов сразу
 
 import math
 import unittest
